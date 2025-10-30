@@ -27,6 +27,11 @@ class AppTheme{
         fontWeight: FontWeight.w500,
         color: white,
       ),
+      labelLarge: TextStyle(
+        fontSize: 20,
+        fontWeight: FontWeight.bold,
+        color: white,
+      ),
 
       titleMedium: TextStyle(
         fontSize: 16,
