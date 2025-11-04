@@ -18,11 +18,13 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(selectedCategory == null ? 'Home' : selectedCategory!.name)),
-      drawer: HomeDrawer(onGoToHomeClicked: resetSelectedCategory,),
+      appBar: AppBar(
+        title: Text(selectedCategory == null ? 'Home' : selectedCategory!.name),
+      ),
+      drawer: HomeDrawer(onGoToHomeClicked: resetSelectedCategory),
       body: selectedCategory == null
           ? CategoriesView(onCategorySelected: onCategorySelected)
-          : NewsView(categoryId:selectedCategory!.id ,),
+          : NewsView(categoryId: selectedCategory!.id),
     );
   }
 
@@ -32,7 +34,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void resetSelectedCategory() {
-    if(selectedCategory == null )return;
+    if (selectedCategory == null) return;
     selectedCategory = null;
     setState(() {});
   }
